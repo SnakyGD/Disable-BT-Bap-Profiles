@@ -1,4 +1,4 @@
-# Disable-BT-Bap-Profiles
+# Disable-BT-BAP-Profiles
 KernelSU/Magisk module to disable the `Bluetooth LE audio mode` setting on Android 17
 
 It is installed like a standard Magisk/KernelSU module.
