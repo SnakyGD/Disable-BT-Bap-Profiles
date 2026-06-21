@@ -1,0 +1,6 @@
+id=bt_bap_disable
+name=Disable BT BAP Profiles
+version=1.0
+versionCode=1
+author=SnakyGD
+description=Sets BAP broadcast/unicast profiles to false on boot
